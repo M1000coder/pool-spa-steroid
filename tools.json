@@ -1,0 +1,206 @@
+[
+  {
+    "name": "Pool volume",
+    "unit": "m\u00b3",
+    "fields": [
+      {
+        "label": "Length (m)",
+        "default": 8.0
+      },
+      {
+        "label": "Width (m)",
+        "default": 4.0
+      },
+      {
+        "label": "Depth (m)",
+        "default": 1.5
+      }
+    ],
+    "expr": "a*b*c"
+  },
+  {
+    "name": "Chlorine dose",
+    "unit": "g",
+    "fields": [
+      {
+        "label": "Volume (m\u00b3)",
+        "default": 48.0
+      },
+      {
+        "label": "Rise needed (mg/L)",
+        "default": 2.0
+      },
+      {
+        "label": "Product strength (%)",
+        "default": 65.0
+      }
+    ],
+    "expr": "a*b/(c/100)"
+  },
+  {
+    "name": "Salt needed",
+    "unit": "kg",
+    "fields": [
+      {
+        "label": "Volume (m\u00b3)",
+        "default": 48.0
+      },
+      {
+        "label": "Target (g/L)",
+        "default": 4.0
+      },
+      {
+        "label": "Current (g/L)",
+        "default": 3.2
+      }
+    ],
+    "expr": "a*(b-c)"
+  },
+  {
+    "name": "Heating energy",
+    "unit": "kWh",
+    "fields": [
+      {
+        "label": "Volume (m\u00b3)",
+        "default": 48.0
+      },
+      {
+        "label": "Heat by (\u00b0C)",
+        "default": 3.0
+      }
+    ],
+    "expr": "a*b*1.16"
+  },
+  {
+    "name": "Heating cost",
+    "unit": "\u20ac",
+    "fields": [
+      {
+        "label": "kWh needed",
+        "default": 167.0
+      },
+      {
+        "label": "Price (\u20ac/kWh)",
+        "default": 0.32
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Pump runtime",
+    "unit": "hours/day",
+    "fields": [
+      {
+        "label": "Volume (m\u00b3)",
+        "default": 48.0
+      },
+      {
+        "label": "Pump flow (m\u00b3/h)",
+        "default": 12.0
+      },
+      {
+        "label": "Turnovers",
+        "default": 2.0
+      }
+    ],
+    "expr": "a/b*c"
+  },
+  {
+    "name": "Evaporation loss",
+    "unit": "litres/day",
+    "fields": [
+      {
+        "label": "Surface (m\u00b2)",
+        "default": 32.0
+      },
+      {
+        "label": "Loss (mm/day)",
+        "default": 5.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Shock treatment",
+    "unit": "g",
+    "fields": [
+      {
+        "label": "Volume (m\u00b3)",
+        "default": 48.0
+      },
+      {
+        "label": "Dose (g/m\u00b3)",
+        "default": 15.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Cover savings",
+    "unit": "\u20ac/season",
+    "fields": [
+      {
+        "label": "Heating cost (\u20ac)",
+        "default": 600.0
+      },
+      {
+        "label": "Saving (%)",
+        "default": 55.0
+      }
+    ],
+    "expr": "a*b/100"
+  },
+  {
+    "name": "Chemical monthly",
+    "unit": "\u20ac/month",
+    "fields": [
+      {
+        "label": "Chlorine (\u20ac)",
+        "default": 28.0
+      },
+      {
+        "label": "pH (\u20ac)",
+        "default": 9.0
+      },
+      {
+        "label": "Extras (\u20ac)",
+        "default": 12.0
+      }
+    ],
+    "expr": "a+b+c"
+  },
+  {
+    "name": "Spa refill cost",
+    "unit": "\u20ac",
+    "fields": [
+      {
+        "label": "Litres",
+        "default": 1200.0
+      },
+      {
+        "label": "Water (\u20ac/m\u00b3)",
+        "default": 4.5
+      },
+      {
+        "label": "Heat (\u20ac)",
+        "default": 6.0
+      }
+    ],
+    "expr": "a/1000*b+c"
+  },
+  {
+    "name": "Backwash water",
+    "unit": "litres",
+    "fields": [
+      {
+        "label": "Flow (L/min)",
+        "default": 180.0
+      },
+      {
+        "label": "Minutes",
+        "default": 3.0
+      }
+    ],
+    "expr": "a*b"
+  }
+]
